@@ -26,7 +26,8 @@
                 {{#each post.metadata.timeline}}
                 <section id="{{id}}" class="story-slide" aria-label="{{id}}" aria-roledescription="slide" tabindex="-1">
                     <h2>{{id}}</h2>
-                    <figure class="story-figure">
+                    <figure class="story-figure{{#if noImage}} story-figure--text{{/if}}">
+                        {{#unless noImage}}
                         <div class="story-media">
                             {{#if video}}
                             <video controls loop muted playsinline preload="metadata" {{#if poster}}poster="{{poster}}"{{/if}} aria-label="{{alt}}">
@@ -42,6 +43,7 @@
                             <button type="button" class="story-image-next" aria-label="{{#if @last}}Read the story again{{else}}Next moment{{/if}}" hidden></button>
                             {{/if}}
                         </div>
+                        {{/unless}}
                         <figcaption class="story-caption">
                             {{{md captionText}}}
                         </figcaption>

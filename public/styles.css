@@ -1352,6 +1352,11 @@ body:has(.story-reader) footer {
     line-height: 1.5;
 }
 
+.story-figure--text .story-caption {
+    padding-top: 0;
+    font-size: 1.15rem;
+}
+
 .story-controls {
     margin-top: 0.75rem;
     padding-top: 0.5rem;

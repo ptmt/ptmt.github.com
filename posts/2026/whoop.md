@@ -9,30 +9,30 @@ timeline:
     img: /media/2026/whoop/watch_vs_whoop.png
     alt: Apple Watch Series 10 and Whoop lying together
   - id: Day 1, Hardware
-    captionText: First impression dissapoints. Changing bands is simple, but clumsy and low confidence. It feels less premium than Apple Watch. For swimming I usually hate any non-rubber bands in water, but rubber band for Whoop is not nice in casual 24x7 life. *I hope I'll get used to it.* 
-    img: /media/2026/whoop/watch_vs_whoop.png
-    alt: This is what Whoop + bracelet look like
+    captionText: First impression disappoints. Changing bands is simple, but clumsy and low confidence. It feels less premium than Apple Watch. For swimming I usually hate any non-rubber bands in water, but rubber band for Whoop is not nice in casual 24x7 life. *I hope I'll get used to it.* 
+    img: /media/2026/whoop/whoop_on_wrist.jpg
+    alt: Side view of my wrist wearing a beige knit WHOOP band, hand resting by the pocket of grey sweatpants
   - id: Day 2, Fashion
     captionText: |
-      Fashion attribute for people who share similar values and lifestyles. It also unlocks you to wear nice physical watches and not loose "recovery" data at the same time. Do you want to wear a  $100K watch, not some stupid Apple Watch or Garmin, right?
+      Fashion attribute for people who share similar values and lifestyles. It also unlocks you to wear nice physical watches and not lose "recovery" data at the same time. Do you want to wear a $100K watch, not some stupid Apple Watch or Garmin, right?
 
       _Photos: [Wan Mikhail Roslan / NurPhoto via Getty Images, via GQ Italia](https://www.gqitalia.it/article/charles-leclerc-orologi-richard-mille-whoop); [Photopress.be, via Pianeta MTB](https://www.pianetamountainbike.it/risultati-gare-mtb/20863-campionati-mondiali-cyclo-cross/71929-van-der-poel); [WHOOP press kit](https://www.whoop.com/us/en/press-center/)._
     img: /media/2026/whoop/fashion-collage.jpg
     alt: Three photos of Charles Leclerc, Mathieu van der Poel and Cristiano Ronaldo wearing WHOOP bands, in the paddock, celebrating a cycling victory and training with a football
   - id: Day 7, iOS app
-    captionText: The app is optimized for retention and it shows. It's just feels right, and I didn't have any problems with finding what I want in it.
+    captionText: The app is optimized for retention and it shows. It just feels right, and I didn't have any problems with finding what I want in it.
     img: /media/2026/whoop/ios_app.jpeg
     alt: iOS App Screenshot
   - id: Day 14, Charging
     captionText: |
-      Not needing to charge it for weeks is a nice feeling, but surprisingly not that important. Unless you travel often, maybe. And you supposed to charge it on you, so you won't loose even a heartbeat. But I'm not convinced. I feel like a prisoner.
+      Not needing to charge it for weeks is a nice feeling, but surprisingly not that important. Unless you travel often, maybe. And you're supposed to charge it on you, so you won't lose even a heartbeat. But I'm not convinced. I feel like a prisoner.
 
       _Video: © [WHOOP](https://www.whoop.com/)._
     video: /media/2026/whoop/basic_charger.mp4
     poster: /media/2026/whoop/basic_charger.jpg
     alt: WHOOP basic charger plugged in while worn on the wrist
   - id: Day 30, Calibrated
-    captionText: My Whoop's finally calibrated. But what it shows me is barely interesting. HRV in the morning I have hardly trust. 5K steps is too low, but I hoped it can capture other type of all day movement and normalize it. 
+    captionText: My Whoop's finally calibrated. But what it shows me is barely interesting. I hardly trust the morning HRV. 5K steps is too low, but I hoped it can capture other type of all day movement and normalize it. 
     img: /media/2026/whoop/8D534E91-C7FF-48E0-B445-763970033A2F_1_105_c.jpeg
     alt: WHOOP Age dashboard showing an age of 33, weekly activity metrics, steps, and VO2 max
   - id: Day 60, Feel
@@ -47,27 +47,28 @@ timeline:
     img: /media/2026/whoop/sickness_comparison.png
     alt: Two WHOOP screenshots showing 1% and 31% recovery, with a message attributing low recovery to heavy strain
   - id: Day 70, Auto Detection
-    captionText: What I rellay like is auto detecting side activities, some of them can be quite challenging in terms of heart rate or muscle strain. If makes you feel somewhat better if you have a goal and want to measure everything.
+    captionText: What I really like is auto detecting side activities, some of them can be quite challenging in terms of heart rate or muscle strain. It makes you feel somewhat better if you have a goal and want to measure everything.
     img: /media/2026/whoop/auto_detected_activities.png
     alt: WHOOP app listing sleep, walking, and multiple yard work and gardening activities with strain scores
   - id: Day 80, More Metrics
     captionText: HRV is not a holy grail, but Whoop relies on it too much. I hoped that a lot of secret sauce overweight the lack of transparency, but so far it doesn't. The trends feature for example, can confuse cause and effect too — Whoop credits caffeine with 8% better recovery, but I only drink coffee when I'm healthy and feel great, not the other way around. It seems software is on the limit, we need another breakthrough for more data, like a glucose sensor. And somehow measure true muscle strain.
     img: /media/2026/whoop/B08F14B9-3889-43BC-A92A-394CA738C304_1_105_c.jpeg
     alt: WHOOP Recovery Impact Analysis showing caffeine with a +8% recovery impact and consistent bedtime with +6%
-  - id: Day, 90 Big Brother
+  - id: Day 90, Big Brother
     captionText: Big Brother concern. 24x7 continuous monitoring and data collection. Thank god it doesn't have GPS at least, right?
-    alt: Big Brother concern
+    img: /media/2026/whoop/whoop_memory.jpeg
+    alt: WHOOP Memory screen remembering a low grade fever I reported, with a toggle saying it is actively influencing my coaching
   - id: Day 100, Closed Garden
-    captionText: All the data lives inside the app, Starva and Apple Health is very limited. I only got the data behind this view of my recovery, strain and sleep when I requested a full data export from Whoop after my subscription ended.
+    captionText: All the data lives inside the app, Strava and Apple Health is very limited. I only got the data behind this view of my recovery, strain and sleep when I requested a full data export from Whoop after my subscription ended.
     img: /media/2026/whoop/recovery_strain_sleep.png
     alt: Grids of colored squares showing recovery in green and yellow, strain in blue, and sleep in purple from my Whoop data export
   - id: Day 150, Am I really better now
-    captionText: so I keep going do a run now in pursiut of better VO2Max or lower heart rate
+    captionText: so I keep going do a run now in pursuit of better VO2Max or lower heart rate
     img: /media/2026/whoop/1F35E9B8-F40D-4F10-B36C-97BA22AE6314_1_105_c.jpeg
     alt: WHOOP heart rate zones 4–5 trend showing weekly activity totals and a 34-minute weekly average
   - id: Day 180, Two Device Problem
     captionText: |
-      In most cardio interval activities you still would want the second device. In cycling, my main sport, I have a bike computer and a powermeter and an HRM strap anyway. In running, it's a bit more wierd, and in swimming it's just **ridiculous**. So my current solution is a bicep strap, it's a bit comfier and at least I get to pretend I wear only one watch.
+      In most cardio interval activities you still would want the second device. In cycling, my main sport, I have a bike computer and a powermeter and an HRM strap anyway. In running, it's a bit more weird, and in swimming it's just **ridiculous**. So my current solution is a bicep strap, it's a bit comfier and at least I get to pretend I wear only one watch.
 
       _Photos: © WHOOP ([bicep band](https://shop.whoop.com/us/en/products/coreknit-bicep-band/), [arm sleeve](https://shop.whoop.com/us/en/products/5-0-arm-sleeve/), [WHOOP Body](https://www.whoop.com/us/en/accessories-guide/))._
     img: /media/2026/whoop/wearing-options-collage.jpg
@@ -77,6 +78,6 @@ timeline:
     img: /media/2026/whoop/365_day_streak.png
     alt: WHOOP app celebrating a 365-day streak with the New Day Streak Unlocked message
   - id: Day 400, Epilogue
-    captionText: There's a strange emptiness now. After a year with Whoop, I got used to having those numbers waiting for me, even when I didn't trust them. I'm still looking for the next device. For now, I miss having that little record of my day.
-    alt: Life without Whoop while searching for the next device
+    captionText: There's a strange emptiness now. I got back to my occasional Apple Watch and AnyProgress. I'm still looking for the next device. I thought Oura Ring is perfect fit, but it's unusually expensive. FitBit Air has the same two-device problem, Garmin or Coros are bulky to wear at night. Maybe just newer Apple Watch with all day heart rate? Not sure. I'll detox a couple months more and see.
+    noImage: true
 ---
