@@ -40,7 +40,7 @@
                             {{else}}
                             <span class="story-image-placeholder">Photo to come</span>
                             {{/if}}
-                            <button type="button" class="story-image-next" aria-label="{{#if @last}}Read the story again{{else}}Next moment{{/if}}" hidden></button>
+                            <button type="button" class="story-image-next" aria-label="Next moment" hidden></button>
                             {{/if}}
                         </div>
                         {{/unless}}
@@ -99,7 +99,8 @@
     function show(index, updateHistory = true) {
         if (index < 0 || index >= slides.length) return;
         const focusWillBeHidden = (index !== current && slides[current].contains(document.activeElement))
-            || (index === 0 && document.activeElement === previous);
+            || (index === 0 && document.activeElement === previous)
+            || (index === slides.length - 1 && document.activeElement === next);
 
         slides.forEach((slide, i) => {
             slide.hidden = i !== index;
@@ -111,7 +112,7 @@
             else link.removeAttribute('aria-current');
         });
         previous.disabled = current === 0;
-        next.textContent = current === slides.length - 1 ? 'Read again ↺' : 'Next →';
+        next.disabled = current === slides.length - 1;
         keepChapterVisible();
 
         if (updateHistory) {
@@ -124,7 +125,7 @@
     }
 
     function advance() {
-        show(current === slides.length - 1 ? 0 : current + 1);
+        show(current + 1);
     }
 
     previous.addEventListener('click', () => show(current - 1));
