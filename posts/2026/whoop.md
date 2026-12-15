@@ -55,8 +55,8 @@ timeline:
     alt: WHOOP Recovery Impact Analysis showing caffeine with a +8% recovery impact and consistent bedtime with +6%
   - id: Day 90, Big Brother
     captionText: Big Brother concern. 24x7 continuous monitoring and data collection. Thank god it doesn't have GPS at least, right?
-    img: /media/2026/whoop/whoop-off-body-banner.png
-    alt: WHOOP says “Your WHOOP is off-body” and reminds me to wear it 24/7 to unlock insights.
+    img: /media/2026/whoop/whoop-big-brother-combined.png
+    alt: Two WHOOP notifications, one at 2 AM, ask me to put the band back on. An in-app banner reminds me to wear it 24/7.
   - id: Day 100, Closed Garden
     captionText: All the data lives inside the app, Strava and Apple Health is very limited. I only got the data behind this view of my recovery, strain and sleep when I requested a full data export from Whoop after my subscription ended.
     img: /media/2026/whoop/recovery_strain_sleep.png
