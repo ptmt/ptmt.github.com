@@ -1,6 +1,6 @@
 ---
 title: One Year of Whoop
-draft: true
+published: 2026-12-15T21:56:50
 lang: en
 template: timeline
 timeline:
@@ -10,8 +10,7 @@ timeline:
     alt: Apple Watch Series 10 and Whoop lying together
   - id: Day 1, Hardware
     captionText: First impression disappoints. Changing bands is simple, but clumsy and low confidence. It feels less premium than Apple Watch. For swimming I usually hate any non-rubber bands in water, but rubber band for Whoop is not nice in casual 24x7 life. *I hope I'll get used to it.* 
-    img: /media/2026/whoop/whoop_on_wrist.jpg
-    alt: Side view of my wrist wearing a beige knit WHOOP band, hand resting by the pocket of grey sweatpants
+    noImage: true
   - id: Day 2, Fashion
     captionText: |
       Fashion attribute for people who share similar values and lifestyles. It also unlocks you to wear nice physical watches and not lose "recovery" data at the same time. Do you want to wear a $100K watch, not some stupid Apple Watch or Garmin, right?
