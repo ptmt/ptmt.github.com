@@ -38,7 +38,7 @@
                                 <img src="{{metadata.logo}}" class="garage-logo" alt="{{title}}" />
                                 {{else}}
                                     {{#if metadata.image}}
-                                    <img src="{{metadata.image}}" class="garage-logo" alt="{{title}}" />
+                                    <img src="{{metadata.image}}" class="garage-logo{{#if metadata.appIcon}} garage-app-icon{{/if}}" alt="{{title}}" />
                                     {{else}}
                                     <span class="garage-logo-name">{{title}}</span>
                                     {{/if}}

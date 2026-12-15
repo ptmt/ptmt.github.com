@@ -15,7 +15,7 @@
     <div class="idea-right-column">
         {{#if page.metadata.image}}
         <div class="idea-logo">
-            <img src="{{page.metadata.image}}" alt="{{title}} logo" />
+            <img{{#if page.metadata.appIcon}} class="garage-app-icon"{{/if}} src="{{page.metadata.image}}" alt="{{title}} logo" />
         </div>
         {{/if}}
         <div class="idea-metadata">

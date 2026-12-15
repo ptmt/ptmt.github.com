@@ -989,24 +989,33 @@ html.image-viewer-open {
 }
 
 .garage-card-image {
+    position: relative;
     width: 100%;
-    /* Make cards more compact: shorter media area */
     aspect-ratio: 3 / 1;
     overflow: hidden;
     background: var(--bg-subtle);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: calc(var(--spacing-base) * 0.55);
 }
 
+/* Give object-fit a definite box so tall images cannot overflow the banner. */
 .garage-card-image img {
-    width: auto;
-    height: auto;
-    max-width: 74%;
-    max-height: 74%;
+    position: absolute;
+    inset: 12% 13%;
+    width: 74%;
+    height: 76%;
     object-fit: contain;
     display: block;
+}
+
+.garage-app-icon {
+    border-radius: 22.5%;
+}
+
+.garage-card-image img.garage-app-icon {
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
+    width: auto;
+    height: min(76%, 5rem);
+    aspect-ratio: 1;
 }
 
 .garage-card-content {

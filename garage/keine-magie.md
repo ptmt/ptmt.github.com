@@ -1,7 +1,8 @@
 ---
 title: Keine Magie
 template: idea
-image: /garage-media/keine-magie.svg
+image: /garage-media/keine-magie-ios.png
+appIcon: true
 status: active
 summary: A toolkit for learning German
 link: https://keinemagie.de/
