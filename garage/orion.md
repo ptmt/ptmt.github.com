@@ -1,6 +1,7 @@
 ---
 title: Orion
 template: idea
+image: /garage-media/orion.svg
 status: active
 summary: A sublight spacecraft study and short-film concept
 tags: spacecraft, blender, film

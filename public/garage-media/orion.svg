@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100" role="img" aria-labelledby="title">
+  <title id="title">Orion in side profile: bow shield, longitudinal radiators and aft drive</title>
+  <g fill="none" stroke="#262626" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 11C19 20 15 36 15 50s4 30 17 39h9V11Z"/>
+    <path d="M41 39l50-6m-50 28 50 6M48 40l36 20m-36 0 36-20"/>
+    <path d="M92 32h40l10 9v18l-10 9H92l-7-8V40Z"/>
+    <path d="M142 42h91l9 8-9 8h-91"/>
+    <path d="M151 15h79l12 10h-91Zm0 70h79l12-10h-91Z"/>
+    <path d="M162 25v17m46-17v17m-46 16v17m46-17v17"/>
+    <path d="M239 41h18l10-6h17v16h-17l-10-5m-18 13h18l10 6h17V51h-17l-10 4"/>
+  </g>
+</svg>

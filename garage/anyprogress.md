@@ -1,6 +1,7 @@
 ---
 title: AnyProgress
 template: idea
+image: /garage-media/anyprogress.png
 status: active
 summary: Custom progress rings for Apple Health
 link: https://apps.apple.com/us/app/anyprogress-three-indicators/id1546710597
